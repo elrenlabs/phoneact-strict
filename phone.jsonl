@@ -1,0 +1,136 @@
+{"id":"phone-pa-02903","text":"can you find some cash and carry places for me","intent":"search_places","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02986","text":"Play the World Championships preview episode of The Cycling Podcast.","intent":"play_podcast","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02688","text":"Quick, find knee physiotherapy clinic on the map.","intent":"search_places","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03160","text":"I'm heading to the language exchange meetup at the Vancouver Public Library, and I want Hannah Patel to be able to find me—please share my current location with Hannah Patel.","intent":"share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03248","text":"Turn off the living room heater and turn on the kitchen coffee maker.","intent":"control_smart_plug","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02547","text":"Could you please tell me how many steps I walked on Thursday? I just moved here and was exploring the neighbourhood on foot.","intent":"get_step_count","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02596","text":"Turn on Bluetooth and show me my recent calls.","intent":"list_recent_calls+set_bluetooth","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02939","text":"Can you tell me tomorrow's forecast and turn dark mode on?","intent":"get_weather+set_dark_mode","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03093","text":"Can you find hotel rooms in Savannah, GA for two guests?","intent":"clarify","want":"none","kind":"clarify","day":null}
+{"id":"phone-pa-02890","text":"um can you track my two parcels RA483920175NZ and CP761284903NZ please","intent":"track_package","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03169","text":"While we're planning our family holiday late at night, I'm thinking about how the kids should prepare for their upcoming test. Could you share an interesting fact explaining why spaced practice works better than cramming?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02682","text":"I'm starting the evening shift and want the lobby lighting set for the evening, so please run my saved Lobby Evening scene.","intent":"activate_scene","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02715","text":"Delete holiday hamper packing on Friday December 10th. Double-booked.","intent":"delete_event","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-02707","text":"um can you check my sleep from the night before last and search my notes for seed round investor questions","intent":"get_sleep_summary+search_notes","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02509","text":"Can you pull up Natalie Brennan's phone number and email?","intent":"search_contacts","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02517","text":"Could you please run the Plant shelf grow lights scene?","intent":"activate_scene","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03276","text":"Could you please laminate my packing checklist and tape it to the inside of my suitcase handle so it stays durable for our school-holiday trip?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02908","text":"Turn do not disturb on until 7am tomorrow.","intent":"set_do_not_disturb","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03114","text":"Can you send Megan Carter my current location and turn the Wi-Fi on?","intent":"set_wifi+share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03009","text":"Can you turn on my personal hotspot, please?","intent":"set_hotspot","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02796","text":"Check the live status of flight 6E2145 and give me the latest news headlines.","intent":"get_flight_status+get_news_headlines","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03263","text":"Can you block the number 604-555-0187 and look up hotel rooms in Victoria, BC for my sister and me, checking in on Monday November 1st and out on Tuesday November 9th?","intent":"block_number+search_hotels","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03278","text":"hey, how's the air quality and pollen right now? wondering if it's okay to open the windows.","intent":"get_air_quality","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02690","text":"Move my Commuter bike tune-up to Friday October 1 at 7 pm.","intent":"move_event","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-02584","text":"Search my notes for Chloe Singh late checkout firm pillow.","intent":"search_notes","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02810","text":"Can you tell me what Coca-Cola stock is doing right now, and also how much Apple stock costs today?","intent":"get_stock_price","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02686","text":"Tell me a cheesy vet-themed joke about dogs or cats to cheer up my nervous patients and the team after this long shift.","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02523","text":"Play my Team Bus Bangers playlist on shuffle.","intent":"play_music","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02866","text":"Tonight, after I put the kids to bed, I want to thank my partner in a way that feels genuine and memorable. What are some thoughtful, specific compliments I can give them in front of our two small children without sounding generic or rehearsed?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-03081","text":"Could you please switch on the dough prover?","intent":"control_smart_plug","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02946","text":"what's 68 centimetres in millimetres?","intent":"convert_units","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03044","text":"What's one quick, surprising driving tip I can try on tomorrow's school run?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-03273","text":"Share my live location.","intent":"clarify","want":"none","kind":"clarify","day":null}
+{"id":"phone-pa-03245","text":"thanks for this week's training plan, nailed my 18 km run this morning","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02750","text":"Set my phone screen brightness to 92, quick—I can barely see it out here.","intent":"set_brightness","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02911","text":"Look up the saved contact Priya Okafor and give me her phone number.","intent":"search_contacts","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02935","text":"I'm at Megan Okafor's stop and need the gate code and drop-off instructions I saved in my notes. Search my notes for Megan Okafor gate code drop-off.","intent":"search_notes","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03070","text":"um would it be more polite to play a light comedy podcast or a news podcast while i drive my coworker home since shes sensitive to political banter","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02841","text":"Can you make my Galaxy Watch ring so I can find it?","intent":"find_device","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03096","text":"could you share my live location with Raj for 30 minutes?","intent":"share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02837","text":"Could you please read out only my unread messages and block Kevin Nguyen's calls and texts?","intent":"block_number+read_messages","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03059","text":"Book a hotel room in Denver, Colorado, checking in Thursday January 13 and checking out Saturday January 22, for me and a colleague.","intent":"search_hotels","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02833","text":"Find Maya Reyes in my contacts and give me her phone number so I can contact her about the upcoming school tour.","intent":"search_contacts","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02703","text":"Set the thermostat to 23.5 degrees Celsius in auto mode.","intent":"set_thermostat","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02842","text":"Can you show me what's on my calendar for Thursday, April 9?","intent":"list_events","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02776","text":"The toddler's finally asleep, so could you stop the bedtime music on the bedroom speaker?","intent":"media_control","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02625","text":"i'm backstage waiting for my set and could use a quick fun fact linking philosophy and music—something to chew on.","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02830","text":"I'm heading out for my Saturday shift and want my headphones ready before I cycle to work, so connect my phone to the Shokz OpenRun Pro.","intent":"connect_bluetooth_device","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03295","text":"can you share my live location with Callum so he knows when to let me in, and order us a takeaway curry from Deliveroo?","intent":"share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03085","text":"Could you please turn on my personal hotspot?","intent":"set_hotspot","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02756","text":"um put on the live radio station ktar news 92.3 fm i need traffic and weather updates on my way to the next stop","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02702","text":"Can you start turn-by-turn navigation to The Permit Room, Breach Candy, Mumbai?","intent":"start_navigation","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02630","text":"Please accept my thanks for sorting out those follow-up notes—that’s a weight off my shoulders before the next meeting.","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-03148","text":"Tell me a fun fact about the history of chess.","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02511","text":"Play some music by Tame Impala.","intent":"play_music","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02953","text":"Could you 3D-print a tactile relief map of the Andes for the touch table by Friday?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02712","text":"Could you please delete the reminder to buy taper candles? I already picked them up at Target.","intent":"delete_reminder","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-03109","text":"Share my current location with Jasmine Brennan, and change my wallpaper to a calm study desk image.","intent":"share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02581","text":"Can you give me a short, clean animal-themed riddle with the answer? I want something light to share with the team in a quiet moment.","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02583","text":"What's the difference between borrow and lend, and which one do I use if a flatmate wants to take my frying pan for the weekend?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02940","text":"could you check how many steps i walked on Monday 8 March?","intent":"get_step_count","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02898","text":"Block calls and texts from Wes Okafor.","intent":"block_number","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03003","text":"hey, can you look for hotel rooms in New Orleans, Louisiana, checking in on February 3rd for nine nights?","intent":"search_hotels","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03048","text":"Does 'Printed with care in Portland' or 'Carefully printed in Portland' sound warmer and more natural for the packaging label?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02814","text":"Add a task to my to-do list: Buy more 120-grit sandpaper, due Wednesday.","intent":"add_todo","want":"add","kind":"event","day":"wednesday"}
+{"id":"phone-pa-03230","text":"Price and wait time from Olive & Ash Salon, 1524 W North Avenue, Chicago, IL to Nikhil's home, 2134 N Hoyne Avenue, Chicago, IL—don't book it. Post on Instagram that the salon is running five minutes late.","intent":"get_ride_estimate","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02683","text":"check off mom's prescription pickup at CVS","intent":"complete_todo","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-03083","text":"I've booked the five-a-side pitch for next Sunday and need to collect the pitch money—can you ask someone to send me £12.50?","intent":"clarify","want":"none","kind":"clarify","day":null}
+{"id":"phone-pa-02789","text":"Could you show me my recent transactions for the savings account and turn battery saver off?","intent":"get_recent_transactions+set_battery_saver","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02818","text":"kill the 3:05 alarm today and set my wallpaper to one of my camera roll photos","intent":"delete_alarm","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-02836","text":"Can you start the robot vacuum and tell me which reminders I've still got pending?","intent":"list_reminders+start_vacuum","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02641","text":"can you put semi-skimmed milk, wholemeal bread and a punnet of strawberries on my shopping list?","intent":"add_to_shopping_list","want":"add","kind":"list","day":null}
+{"id":"phone-pa-02706","text":"um so my partner grew up abroad and keeps getting confused by the assistant referee waving that flag can you just explain the offside rule in really simple terms before the lads come over to watch the match","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02781","text":"Delete my note Jan 5 controlled substance count.","intent":"delete_note","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-02950","text":"hey, what's on my calendar this coming weekend, saturday and sunday?","intent":"list_events","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02978","text":"Could you please give me a fun cooking fact I can share with the breakfast crew to keep things light?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02513","text":"hey, take me to Embassy TechVillage, Devarabeesanahalli, Bengaluru and start giving me directions","intent":"start_navigation","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02857","text":"Please search my inbox for unread emails containing \"offer accepted\".","intent":"search_emails","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02704","text":"Resume the audiobook Fever Pitch and tell me what 28.5 divided by 3 is.","intent":"calculate+play_audiobook","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03052","text":"I’m starting a busy Friday prep shift, so turn off Wi-Fi to help me focus, and find hotel rooms in Charleston, SC for my culinary trip, checking in December 4 and out December 13.","intent":"search_hotels+set_wifi","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02541","text":"Turn off the flashlight and show me my recent calls, quick.","intent":"list_recent_calls+set_flashlight","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02868","text":"Delete the Subcontractor walkthrough from my calendar and start the robot vacuum in the Home Office.","intent":"delete_event+start_vacuum","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-03128","text":"Can you look for a hotel room in Montreal, QC for two guests, checking in on 12 March and staying four nights?","intent":"search_hotels","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02947","text":"Can you take a photo with a 5-second timer and turn on battery saver before I head out?","intent":"set_battery_saver+take_photo","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02597","text":"hey, save the song that's playing to my New Flat Vibes playlist","intent":"add_current_song_to_playlist","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02954","text":"I'm sorting donated books for our clinic waiting room and want to label them accurately. What's the difference between a preface and a foreword in a book?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02737","text":"Play Born a Crime","intent":"play_audiobook","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03279","text":"I'm out on the road early for work and want to see what a ride would cost and how long the wait would be - can you check that without booking it?","intent":"clarify","want":"none","kind":"clarify","day":null}
+{"id":"phone-pa-02549","text":"Show my recent incoming calls and my alarms.","intent":"list_alarms+list_recent_calls","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03042","text":"Air quality and pollen right now?","intent":"get_air_quality","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02726","text":"I'm heading out to do some stargazing tonight and want something to listen to on the drive. Put on JAZZ.FM91 live.","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02934","text":"Can you walk me through how to do a bodyweight squat with correct form, and tell me what common mistakes I should avoid?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02920","text":"hey, can you run the robot vacuum in the home office for me?","intent":"start_vacuum","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02914","text":"Set the thermostat to 22.5 degrees Celsius.","intent":"set_thermostat","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02555","text":"Could you please tell me how long it usually takes to get to Burton Barr Central Library without starting navigation, and also how many steps I've taken today?","intent":"get_step_count+get_travel_time","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02604","text":"Put KYGO 98.5 FM on the radio.","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02985","text":"Read me the latest messages that have come into Slack.","intent":"read_messages","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03153","text":"Could you please find hotel rooms in Shinjuku, Tokyo, checking in on 12 November for five nights, play the audiobook The Midnight Library, and set my ringtone and notification volume to 35?","intent":"play_audiobook+search_hotels+set_volume","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02532","text":"Search my gallery for all photos from November 2026 and remove the photobomber from the best one for the flyer.","intent":"search_photos","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02999","text":"Turn off airplane mode and set the thermostat to 73.5 degrees Fahrenheit, quick.","intent":"set_airplane_mode+set_thermostat","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02767","text":"I'm up early for my food bank shift and want to check how well I slept the night before last.","intent":"get_sleep_summary","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02563","text":"I've finished loading at the depot before the early morning cut-off, so can you cancel the timer labelled Depot load cut-off?","intent":"cancel_timer","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-02664","text":"Show my shopping list and open Instacart.","intent":"get_shopping_list+open_app","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02562","text":"can you add oat milk, cage-free eggs, dish soap, and frozen dumplings to my grocery shopping list?","intent":"add_to_shopping_list","want":"add","kind":"list","day":null}
+{"id":"phone-pa-02992","text":"Turn off Bluetooth and show my recent bank transactions.","intent":"get_recent_transactions+set_bluetooth","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02531","text":"Unlock the studio door.","intent":"set_lock","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02542","text":"Could you turn my game sketch into a print-and-play prototype with a professionally printed board, cards, and wooden tokens, then have the finished set shipped to me by Friday?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-03055","text":"I'm planning a summer festival trip to Edinburgh with my three flatmates and need somewhere to stay. Please find hotel rooms in Edinburgh city centre for four guests, checking in on Wednesday 28 July for eight nights.","intent":"search_hotels","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02535","text":"Tell me the current local time in Sydney.","intent":"get_world_time","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03077","text":"Can you share my current location with Brooke Brennan?","intent":"share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03122","text":"Can you share my live location with Natalie Murphy for the next hour?","intent":"share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02660","text":"We're going to a birthday party at Phoenix Marketcity, Whitefield—how long will it take to get there?","intent":"get_travel_time","want":"none","kind":"question","day":null}
+{"id":"phone-pa-03125","text":"Switch on the kettle and check the current status of flight 6E2143.","intent":"control_smart_plug+get_flight_status","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02687","text":"Can you make my Bakery iPad ring? I think I've misplaced it.","intent":"find_device","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02503","text":"Could you please share some practical ways to use nature-inspired analogies to stimulate inventive product concepts during a cross-functional team workshop?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02571","text":"Hurry, track my parcel for me — the tracking number is EE482917635IN.","intent":"track_package","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02728","text":"Could you please tell me the current local time in Santiago, Chile?","intent":"get_world_time","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02519","text":"Could you unlock the smart lock at the museum staff entrance and start the stopwatch, please?","intent":"set_lock+start_stopwatch","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02874","text":"Can you scan my signed rental agreement with the camera and save it as a PDF, then start turn-by-turn navigation to Bunnings Prahran, 212 Chapel Street, Prahran VIC 3181?","intent":"scan_document+start_navigation","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02863","text":"Quick, unlock the 5/18 Pacific Parade front door.","intent":"set_lock","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02768","text":"Pull up my photos from last Sunday.","intent":"search_photos","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02970","text":"Could you please play BBC Radio London live in the background, and also update the hotel booking system to mark room 214 as clean and ready for check-in?","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03076","text":"Could you please share my current location with Fiona Patel so the family can meet me here?","intent":"share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02751","text":"Can you check what reminders I've still got coming up and switch on the lights in the lounge?","intent":"control_lights+list_reminders","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-02956","text":"Move Cake tasting with Bethany to tomorrow at 8 PM.","intent":"move_event","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-02867","text":"Could you please block all shopping apps on my phone whenever I feel like buying more woodworking gear?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-03043","text":"Honestly, you're the best thing on my phone — everything's been sorted so smoothly this season. So as a little keepsake, could you hand-knit me a proper woollen scarf in the club's colours for the new season?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02959","text":"Could you please convert 50 kilometers per hour to miles per hour and delete the note titled Niagara garden tour 2025?","intent":"convert_units+delete_note","want":"none","kind":"remove","day":null}
+{"id":"phone-pa-03211","text":"Share my location with Megan Reyes for two hours and start recording a video.","intent":"record_video+share_location","want":"none","kind":"elsewhere","day":null}
+{"id":"phone-pa-03072","text":"Quick, share my current location.","intent":"clarify","want":"none","kind":"clarify","day":null}
+{"id":"phone-pa-02716","text":"What's the quick fun-fact reason panning with a sprinting receiver blurs the background but keeps the player sharp?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-02613","text":"Can you explain in plain English how engine exhaust, freezing temperatures, and atmospheric humidity combine to form the visible white trails I sometimes see behind high-altitude aircraft?","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-03159","text":"Find me a hotel in Alnwick for two.","intent":"clarify","want":"none","kind":"clarify","day":null}
+{"id":"phone-pa-03041","text":"Since I’m taking my elementary students outdoors, I need to check the air first. What are the air quality index and pollen count in Pasadena, California right now?","intent":"get_air_quality","want":"none","kind":"question","day":null}
+{"id":"phone-pa-02875","text":"I've been drafting my journal article for hours and need a quick brain break. Tell me a fun etymology fact about where the biology word 'cell' actually comes from.","intent":"no_tool","want":"none","kind":"no_tool","day":null}
+{"id":"phone-pa-03000","text":"Can you strip the vocals out of this old folk recording? I only want the guitar part to play along with.","intent":"no_tool","want":"none","kind":"no_tool","day":null}

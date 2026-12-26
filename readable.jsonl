@@ -1,0 +1,503 @@
+{"id":"massive-5677","text":"what day of the week is november fourteenth","intent":"datetime_query","want":"none","kind":"question","day":null}
+{"id":"massive-5550","text":"don't make any sounds","intent":"audio_volume_mute","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6949","text":"hi please remind the next meeting with my boss it will be at eleven am next monday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-949","text":"that song in the background is annoying","intent":"music_dislikeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-9392","text":"can you find the radio station on spotify that i was listening to yesterday","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7108","text":"remember me to meet reveca today at six p. m.","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-12782","text":"can you show me the directions to go museum of flight in seattle","intent":"transport_query","want":"none","kind":"question","day":null}
+{"id":"massive-3078","text":"what are the lyrics to this song","intent":"music_query","want":"none","kind":"question","day":null}
+{"id":"massive-8026","text":"please set a meeting for tomorrow on my calendar","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-15169","text":"is there anything new on snapchat","intent":"social_query","want":"none","kind":"question","day":null}
+{"id":"massive-5255","text":"play song all the small things","intent":"play_music","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8604","text":"i need to organize a meeting with sarah tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7102","text":"remind me to go grocery shopping for the party on sunday","intent":"calendar_set","want":"add","kind":"event","day":"sunday"}
+{"id":"massive-1907","text":"improve volume clarity","intent":"audio_volume_other","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10938","text":"please add sugar to my grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-6878","text":"schedule a meeting with the accounting department on two thirty p. m. on friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-7440","text":"meeting with joe next week tuesday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7749","text":"set up a reoccurring grocery store trip for every sunday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-1453","text":"change the alarm weekly settings","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-15251","text":"show me the posts of my friends in the last hour","intent":"social_query","want":"none","kind":"question","day":null}
+{"id":"massive-8178","text":"can you invite mr. chen for a meeting next monday six hundred p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-11235","text":"please delete bananas from my shopping list","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-917","text":"remove my morning alarm","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-14123","text":"please tell me how many days in a leap year","intent":"qa_factoid","want":"none","kind":"question","day":null}
+{"id":"massive-735","text":"could you please lower your volume","intent":"audio_volume_down","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7106","text":"create a meeting thursday afternoon for budget review","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-5597","text":"show the playlist","intent":"music_query","want":"none","kind":"question","day":null}
+{"id":"massive-7495","text":"remind me for tomorrow interview","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-3683","text":"olly save all the songs i have listened to more than once","intent":"music_likeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-11493","text":"load my playlist titled country favorites and play it","intent":"play_podcasts","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-4200","text":"snooze all today's alarms permanently","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-10112","text":"how do you cook a good burger","intent":"cooking_recipe","want":"none","kind":"question","day":null}
+{"id":"massive-11858","text":"movies with good reviews","intent":"recommendation_movies","want":"none","kind":"question","day":null}
+{"id":"massive-13369","text":"olly what's the sum of the two numbers four and six","intent":"qa_maths","want":"none","kind":"question","day":null}
+{"id":"massive-5972","text":"could you please remove the set of alarms between eight and nine","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-16105","text":"search the contact","intent":"email_querycontact","want":"none","kind":"question","day":null}
+{"id":"massive-5675","text":"unset all alarm which is set","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-143","text":"i don't like it","intent":"music_dislikeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-5542","text":"please let me know the alarm kept for tuesday's meeting","intent":"alarm_query","want":"none","kind":"question","day":null}
+{"id":"massive-2431","text":"what alarms are upcoming","intent":"alarm_query","want":"none","kind":"question","day":null}
+{"id":"massive-4726","text":"be mute","intent":"audio_volume_mute","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-16731","text":"do i have any new email from ryan","intent":"email_query","want":"none","kind":"question","day":null}
+{"id":"massive-1173","text":"adjust sound","intent":"audio_volume_other","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-14252","text":"how is the stock for compaq doing","intent":"qa_stock","want":"none","kind":"question","day":null}
+{"id":"massive-7841","text":"remind me to pick up more dog food at petco tomorrow at seven twenty p. m.","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-2708","text":"olly i feel like dancing play me some rock north roll","intent":"play_music","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10827","text":"delete list for groceries","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6809","text":"i will attend lily's wedding next week with my boyfriend please add it to my calendar","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7439","text":"meeting with anna this friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-7183","text":"add sally's birthday to calendar for saturday at ten p. m.","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-8195","text":"tell me ten minutes before meeting","intent":"calendar_query","want":"none","kind":"question","day":null}
+{"id":"massive-14114","text":"what is rock sand","intent":"qa_definition","want":"none","kind":"question","day":null}
+{"id":"massive-499","text":"what time is it in des moines","intent":"datetime_query","want":"none","kind":"question","day":null}
+{"id":"massive-3030","text":"i love this song","intent":"music_likeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-1500","text":"turn on hall lights","intent":"iot_hue_lighton","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-4159","text":"hey olly make me laugh with a good joke","intent":"general_joke","want":"none","kind":"question","day":null}
+{"id":"massive-7098","text":"add my car payment on the twelfth in my calendar","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7471","text":"set reminder for my wedding anniversary on ten july","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-4198","text":"remove the alarm set for four hundred am","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6610","text":"artificial intelligence","intent":"news_query","want":"none","kind":"question","day":null}
+{"id":"massive-11903","text":"search for local shops","intent":"recommendation_locations","want":"none","kind":"question","day":null}
+{"id":"massive-7270","text":"pencil me in for sarahs birthday party on the twelveth","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-13088","text":"what's two hundred divided by five","intent":"qa_maths","want":"none","kind":"question","day":null}
+{"id":"massive-8414","text":"remind me to go to dinner with dave on friday at five p. m.","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-2634","text":"lower the speakers","intent":"audio_volume_down","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8954","text":"please remind me of my teachers meeting on thursday at three p. m.","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-60","text":"stop seven am alarm","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8340","text":"clear my next event","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8325","text":"add lunch meetings at noon every day this week","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-10720","text":"what is on my shopping list","intent":"lists_query","want":"none","kind":"question","day":null}
+{"id":"massive-7562","text":"remind me to go to my meeting tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-6803","text":"remind me to call my grandma this sunday","intent":"calendar_set","want":"add","kind":"event","day":"sunday"}
+{"id":"massive-8848","text":"please tell me to take my umbrella because it will be very hot today","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-9760","text":"stop play","intent":"play_audiobook","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-13931","text":"check currencies","intent":"qa_currency","want":"none","kind":"question","day":null}
+{"id":"massive-10811","text":"alexa add bananas to my shopping list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-14677","text":"give me the opening stock price of apple","intent":"qa_stock","want":"none","kind":"question","day":null}
+{"id":"massive-757","text":"turn on the wemo plug socket to connect my charger to it","intent":"iot_wemo_on","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7469","text":"i have multiple meeting today remind in thirty minutes interval before the start of each meeting","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-4776","text":"please tell me what alarms are on","intent":"alarm_query","want":"none","kind":"question","day":null}
+{"id":"massive-5470","text":"alexa please turn on the lights","intent":"iot_hue_lighton","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-14347","text":"what is a hypothesis","intent":"qa_definition","want":"none","kind":"question","day":null}
+{"id":"massive-8421","text":"i need to set a reminder to go to a work meeting on friday at two hundred p. m.","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-2876","text":"make me happy","intent":"general_joke","want":"none","kind":"question","day":null}
+{"id":"massive-11753","text":"olly recommend a restaurant with medium expense","intent":"recommendation_locations","want":"none","kind":"question","day":null}
+{"id":"massive-7389","text":"please remove dinner date scheduled for this friday at nine p. m.","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-10814","text":"add grocery shopping to my to do list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-8997","text":"set on twenty second march badminton match in merita square","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8243","text":"i would like to attend church every sunday at eleven am","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7809","text":"i have a department head meeting friday at nine am sharp","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-2821","text":"change light colors from blue to white","intent":"iot_hue_lightchange","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6054","text":"can you make sure the kitchen light is off","intent":"iot_hue_lightoff","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8585","text":"remind me that i have a birthday party on the thirtieth","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8488","text":"please set an event at ten am one month and two days from now to have a garage sale at my house","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7199","text":"set a notification for three two and one hours before next week's english final","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-4748","text":"i would love the wemo socket to not be active right now","intent":"iot_wemo_off","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8649","text":"i have a sales meeting this thursday at seven am please notify me and add to calendar","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-3996","text":"what is the news in my area","intent":"news_query","want":"none","kind":"question","day":null}
+{"id":"massive-11082","text":"can you find my lists","intent":"lists_query","want":"none","kind":"question","day":null}
+{"id":"massive-2400","text":"isn't it a lovely song please save this for me","intent":"music_likeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7352","text":"will you put in my calendar that john c. and his wife are meeting with us at four p. m. tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7455","text":"remind me about the party tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-6732","text":"add meeting reminder for sunday with my parents in law","intent":"calendar_set","want":"add","kind":"event","day":"sunday"}
+{"id":"massive-13306","text":"who is obama","intent":"qa_factoid","want":"none","kind":"question","day":null}
+{"id":"massive-4113","text":"convert current time from ist to e. s. t.","intent":"datetime_convert","want":"none","kind":"question","day":null}
+{"id":"massive-6951","text":"i want you to remind me the next meeting with my girlfriend it will be at eight p. m. next sunday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-10212","text":"good food","intent":"cooking_recipe","want":"none","kind":"question","day":null}
+{"id":"massive-10937","text":"clear list things to do this weekend","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-11086","text":"add milk to my grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-1986","text":"set the average of the device","intent":"audio_volume_other","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-9489","text":"play music programs in radio","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-1675","text":"remove tuesday alarm of nine am","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8817","text":"add eva's birthday party at roller jam for twelve thirty p. m. on may seventh","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-11151","text":"add chives to my shopping list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-4369","text":"connect to lights","intent":"iot_hue_lightup","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7712","text":"hey olly cancel all my other meetings and calls for second march as it is jim's birthday tag it as an event in your calendar","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-6730","text":"schedule a chat with adam on thursday afternoon","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-11067","text":"please add oranges to my grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-6940","text":"remind me to have launch with boss today at one p. m.","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-1676","text":"remove six am alarm of whole week for future","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-2808","text":"hey olly turn up the lights a little","intent":"iot_hue_lightup","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-599","text":"turn down volume","intent":"audio_volume_down","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-5307","text":"is it twentieth march today","intent":"datetime_query","want":"none","kind":"question","day":null}
+{"id":"massive-8167","text":"put on my calendar meeting with ms. boland on wednesday eight hundred am","intent":"calendar_set","want":"add","kind":"event","day":"wednesday"}
+{"id":"massive-7366","text":"please set a reminder of raju marriage on thirty first of march twenty seventeen","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-13982","text":"dollar rate at present","intent":"qa_currency","want":"none","kind":"question","day":null}
+{"id":"massive-3142","text":"i hate this song do not play it again","intent":"music_dislikeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8305","text":"add a lunch date to my calendar for march fifteenth from twelve noon to one p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7127","text":"set a reminder today at one p. m. to send the presentation","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-1521","text":"decrease the volume to ten","intent":"audio_volume_down","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7625","text":"set a reminder alert for saturday nine am towards payment of electricity bill","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-4289","text":"it is too dark in here increase the brightness of the lights","intent":"iot_hue_lightup","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-9053","text":"set a meeting event reminder with mona on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-13190","text":"tell me which mutual funds have maximum yearly returns","intent":"qa_stock","want":"none","kind":"question","day":null}
+{"id":"massive-3793","text":"unmute the speaker now","intent":"audio_volume_up","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7109","text":"don't forget about meeting reveca today at six p. m.","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-2123","text":"what is the weather like in new brighton pa","intent":"weather_query","want":"none","kind":"question","day":null}
+{"id":"massive-679","text":"i want you to turn off the plug socket before the cell phone is charged","intent":"iot_wemo_off","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7180","text":"remind me at two p. m. tuesday for the three p. m. meeting with the boss","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-7703","text":"hey olly please set a reminder for tomorrow morning ten am meeting","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-1512","text":"change the color to red","intent":"iot_hue_lightchange","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-4536","text":"what are the main news stories on the la times now","intent":"news_query","want":"none","kind":"question","day":null}
+{"id":"massive-7144","text":"delete the party on june first from my calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-7470","text":"set meeting with jack on ten march","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-11176","text":"add a movie name to the wish list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-8605","text":"i need to organize a meeting with sarah tomorrow alexa","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-9855","text":"start audio playback of twilight again","intent":"play_audiobook","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7287","text":"remind me about my anniversary in one day advance","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-5350","text":"can you tell me the time at san francisco","intent":"datetime_query","want":"none","kind":"question","day":null}
+{"id":"massive-7930","text":"remind me about my biology test at fsu on friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-7706","text":"i have a meeting tomorrow morning at ten please remind me","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-8237","text":"hey google can you save next monday night for my date with carl","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7598","text":"please set a meeting to discuss terrorism with fred on the next available meeting day","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-10417","text":"do you want to play a game","intent":"play_game","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8301","text":"remind me of meeting time at seven p. m. next monday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7419","text":"family date this monday","intent":"calendar_set","want":"add","kind":"event","day":"monday"}
+{"id":"massive-4763","text":"hey sound is low can you tune it up","intent":"audio_volume_up","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8436","text":"please set lunch meeting at twelve p. m. for every wednesday in march","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-14458","text":"how would the volkswagen golf car look like","intent":"qa_definition","want":"none","kind":"question","day":null}
+{"id":"massive-10355","text":"play chess","intent":"play_game","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-9002","text":"ok google schedule a meeting with the v. p. of the department on the twenty first of march two thousand and seventeen","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-9147","text":"i want to remove the wedding function on saturday","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-9212","text":"someone play the radio","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10599","text":"can you add milk to my grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-13458","text":"what is six times sixty eight","intent":"qa_maths","want":"none","kind":"question","day":null}
+{"id":"massive-8826","text":"remind me to call the bank next thursday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-11117","text":"could you please remove my card details from wallet","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-286","text":"light up the lights in the kitchen","intent":"iot_hue_lighton","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-135","text":"domino's delivery status","intent":"takeaway_query","want":"none","kind":"question","day":null}
+{"id":"massive-3062","text":"please remove this alarm","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-5114","text":"is there any alarm after five am","intent":"alarm_query","want":"none","kind":"question","day":null}
+{"id":"massive-12978","text":"browsing centers","intent":"qa_maths","want":"none","kind":"question","day":null}
+{"id":"massive-7465","text":"attend party with love this friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-8837","text":"on october first at two p. m. lunch with ann","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8144","text":"add a marriage celebration party on this sunday","intent":"calendar_set","want":"add","kind":"event","day":"sunday"}
+{"id":"massive-3395","text":"turn off my wemo plug socket now","intent":"iot_wemo_off","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-12415","text":"next train to orlando","intent":"transport_query","want":"none","kind":"question","day":null}
+{"id":"massive-7882","text":"please add haircut to march twenty seventh at three p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-12474","text":"where is the closest sweet frog","intent":"recommendation_locations","want":"none","kind":"question","day":null}
+{"id":"massive-473","text":"play the weekend","intent":"play_music","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10277","text":"i'm thinking of a number one to ten","intent":"play_game","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-16662","text":"did i receive any new emails from dan","intent":"email_query","want":"none","kind":"question","day":null}
+{"id":"massive-3237","text":"dim the lights at the living room","intent":"iot_hue_lightdim","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-1746","text":"i love the song do you","intent":"music_likeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-14366","text":"will it be good to buy nike stock today","intent":"qa_stock","want":"none","kind":"question","day":null}
+{"id":"massive-5616","text":"set the time zone to g. m. t.","intent":"datetime_convert","want":"none","kind":"question","day":null}
+{"id":"massive-10444","text":"delete item","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8021","text":"i need a reminder for friday's meeting","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-6939","text":"remind me about tomorrow meeting at ten am","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-10653","text":"remove ice cream from grocery","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6839","text":"do i have any meetings tomorrow","intent":"calendar_query","want":"none","kind":"question","day":null}
+{"id":"massive-15320","text":"please give me the latest feed updates","intent":"social_query","want":"none","kind":"question","day":null}
+{"id":"massive-7705","text":"remind me of my meeting tomorrow ten in the morning","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-8876","text":"mark first january as new year event for every day","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-11417","text":"start the next episode","intent":"play_podcasts","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-5958","text":"can you please stop speaking","intent":"audio_volume_mute","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10791","text":"remove item from list","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-2185","text":"turn off the light of my bed room please","intent":"iot_hue_lightoff","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-11052","text":"please tell me what's on the list","intent":"lists_query","want":"none","kind":"question","day":null}
+{"id":"massive-12143","text":"what is traffic","intent":"transport_traffic","want":"none","kind":"question","day":null}
+{"id":"massive-9052","text":"event calendar monas wedding tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-13973","text":"what movies has neil walker done","intent":"qa_factoid","want":"none","kind":"question","day":null}
+{"id":"massive-7228","text":"can you remind me to go to the corner store on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-3271","text":"remove all alarms set today","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6122","text":"that background song is terrible","intent":"music_dislikeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7719","text":"hey schedule a meeting with mr. ross for this friday noon","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-8278","text":"schedule a reminder on fifteenth march and input name as meeting","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-14798","text":"what is a workhouse","intent":"qa_definition","want":"none","kind":"question","day":null}
+{"id":"massive-7324","text":"notify me when i am supposed to attend the dance recital on march fifth","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-3804","text":"turn on the wemo plug socket","intent":"iot_wemo_on","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-9838","text":"play audiobook snow white","intent":"play_audiobook","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7653","text":"don't forget to remind me of my brother's birthday on april twenty","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-14434","text":"how much euros per u. s. d. today","intent":"qa_currency","want":"none","kind":"question","day":null}
+{"id":"massive-7747","text":"remove all data from my calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8475","text":"add on calendar birthday party tomorrow two p. m. for jane at her house","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-9851","text":"resume joes book from where i left off last time","intent":"play_audiobook","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-22","text":"dim the lights in the kitchen olly","intent":"iot_hue_lightdim","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6447","text":"find a grocery store in town that carries creamed pickled herring","intent":"recommendation_locations","want":"none","kind":"question","day":null}
+{"id":"massive-7806","text":"every other wednesday remind me to go grocery shopping","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-9956","text":"what can i substitute butter with","intent":"cooking_recipe","want":"none","kind":"question","day":null}
+{"id":"massive-7498","text":"is the on the calendar for july two","intent":"calendar_query","want":"none","kind":"question","day":null}
+{"id":"massive-7081","text":"please set a reminder for my five p. m. meeting today","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-8049","text":"make sure to call the babysitter for date night on friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-8106","text":"set a neighbor party for next week","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-16502","text":"what is mary smith's telephone number","intent":"email_querycontact","want":"none","kind":"question","day":null}
+{"id":"massive-5204","text":"convert eight am manila time to new york time","intent":"datetime_convert","want":"none","kind":"question","day":null}
+{"id":"massive-918","text":"please delete my morning alarm","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8753","text":"olly schedule my doctors appointment on friday at two p. m.","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-8971","text":"cancel schedule for seven days from today","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8538","text":"remind me to pay my bills at the start of every month","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7563","text":"remind me about the meeting tomorrow one hour before","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7903","text":"set a reminder for a meeting at two p. m. tomorrow between myself and john","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-4907","text":"open jokes","intent":"general_joke","want":"none","kind":"question","day":null}
+{"id":"massive-7383","text":"set a meeting on the twentieth october ten thirty am","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-1738","text":"dim the garden light by half","intent":"iot_hue_lightdim","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7441","text":"meeting with love the next day","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-6813","text":"could you remind me to take the bins out on thursday","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-8367","text":"schedule my meeting with mr. john hopkins tomorrow one p. m. in the afternoon after lunch","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-11696","text":"what movies is out there in the local cinema","intent":"recommendation_movies","want":"none","kind":"question","day":null}
+{"id":"massive-8650","text":"add a notification reminder and calendar event for thursday at seven am labeled sales meeting please","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-934","text":"change the volume of the speakers","intent":"audio_volume_other","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-14711","text":"what area has at least a thousand miles of open desert","intent":"qa_factoid","want":"none","kind":"question","day":null}
+{"id":"massive-9170","text":"create an empty calendar event for next saturday at ten am","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-9180","text":"set reminder for meeting with john on wednesday at nine am","intent":"calendar_set","want":"add","kind":"event","day":"wednesday"}
+{"id":"massive-7666","text":"will you mark that i have a meeting with tom at three tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-8166","text":"please add the meeting with ms. boland on wednesday eight hundred am to my calendar","intent":"calendar_set","want":"add","kind":"event","day":"wednesday"}
+{"id":"massive-3610","text":"what is the status of my order","intent":"takeaway_query","want":"none","kind":"question","day":null}
+{"id":"massive-7468","text":"please remind me i need to pick my clothes from the cleaner today","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-1220","text":"repeat this song when it ends","intent":"music_settings","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-9173","text":"remind me about the meeting with dentist on the twenty third of may","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7126","text":"remind me to send the presentation today at one p. m.","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-8279","text":"set a reminder on fifteenth march as meeting","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7536","text":"schedule meeting with manager tomorrow at two p. m.","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7057","text":"schedule a lunch meeting with brent on wednesday at noon","intent":"calendar_set","want":"add","kind":"event","day":"wednesday"}
+{"id":"massive-7825","text":"please schedule a hair cutting appointment for one p. m. on saturday","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-11498","text":"podcast next episode","intent":"play_podcasts","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6919","text":"set a notification for fifth march that i have a doctor's appointment at ten am","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-12484","text":"what time does the train leave for chicago","intent":"transport_query","want":"none","kind":"question","day":null}
+{"id":"massive-12990","text":"what is the lowest population per square mile in africa","intent":"qa_factoid","want":"none","kind":"question","day":null}
+{"id":"massive-10934","text":"i need you to put walk the dog on my list to do","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-2402","text":"i need more light","intent":"iot_hue_lightup","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-528","text":"what's your favorite joke","intent":"general_joke","want":"none","kind":"question","day":null}
+{"id":"massive-6877","text":"schedule a meeting with brian billings for two thirty p. m. on friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-8836","text":"add to calendar october first at two p. m. lunch with ann","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-852","text":"turn up lights","intent":"iot_hue_lightup","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7210","text":"olly can you remind me to take the garbage out on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-10646","text":"add car service to my list of things to do today","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-8998","text":"please set on eighth july there is music concert in white field","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-6974","text":"i have a function at washington tomorrow remind it","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7717","text":"fill my calendar with a meeting with garvin and trilly for december fifth at five hundred and thirty p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-678","text":"turn on the t. v. socket when i arrive home","intent":"iot_wemo_on","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7636","text":"add yoga class at noon to my schedule for the next three sundays","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7854","text":"schedule a meeting with the vice president on monday","intent":"calendar_set","want":"add","kind":"event","day":"monday"}
+{"id":"massive-10463","text":"delete list","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-10717","text":"ok google can you remove this item from the list","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8754","text":"schedule my doctors appointment on friday at two p. m.","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-11193","text":"remove frida from contacts","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8749","text":"flag two day after this day as my holiday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-2076","text":"switch on all the lights","intent":"iot_hue_lighton","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6825","text":"add a reminder on thursdays at eleven and thirty am and name it dance classes","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8113","text":"please put mary's birthday party on the twenty second at seven p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7855","text":"set up a meeting with my son's teacher for friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-7407","text":"crate event swimming day on thursday and set it to repeat","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-8395","text":"remind me of my meeting tomorrow at three p. m.","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-6539","text":"mark today as the start of my diet","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-7326","text":"notify me on march eleventh the day of my appointment","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-16738","text":"has any mail received with an attachment","intent":"email_query","want":"none","kind":"question","day":null}
+{"id":"massive-5139","text":"please tell me what is the election result today happened","intent":"news_query","want":"none","kind":"question","day":null}
+{"id":"massive-6963","text":"please remind me one hour before the meeting i have tomorrow morning","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-6954","text":"set a notification about my meeting next tuesday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-9209","text":"play music radio for me","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7474","text":"remember to fix a meeting between me and the players tomorrow evening by seven","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7546","text":"add mike's birthday on march third to my calendar","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8176","text":"can you schedule a meeting with mr. chen on next monday six hundred p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-154","text":"save settings","intent":"music_settings","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7727","text":"i have a birthday on monday set the event","intent":"calendar_set","want":"add","kind":"event","day":"monday"}
+{"id":"massive-7979","text":"remind me about meeting next week","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8415","text":"add a meeting at the office with brian for three p. m. on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-10812","text":"add bananas to my shopping list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-2470","text":"switch on the lights","intent":"iot_hue_lighton","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8697","text":"i have a meeting with al on march twenty first at ten","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-5203","text":"eight am manila time is what in eastern time","intent":"datetime_convert","want":"none","kind":"question","day":null}
+{"id":"massive-10629","text":"please remove this item from the list","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-7931","text":"remind me about my eye exam at walmart on the twenty sixth","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-2961","text":"repeat all","intent":"music_settings","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-1053","text":"this song is not very good","intent":"music_dislikeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7548","text":"add to my calendar mom's fashion dinner for may fifth","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-4723","text":"list my different alarm","intent":"alarm_query","want":"none","kind":"question","day":null}
+{"id":"massive-10502","text":"i need to add pasta and milk to the grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-2038","text":"switch from blue to yellow lights","intent":"iot_hue_lightchange","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-11560","text":"next podcast","intent":"play_podcasts","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-1550","text":"switch off wemo","intent":"iot_wemo_off","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10251","text":"play flappy bird","intent":"play_game","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10376","text":"my games to play in my computers","intent":"play_game","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-119","text":"make me laugh","intent":"general_joke","want":"none","kind":"question","day":null}
+{"id":"massive-5629","text":"turn on the geyser","intent":"iot_wemo_on","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7464","text":"date with love the next day","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-6897","text":"remind me to pick up linda at five in the evening on seventh","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7150","text":"set a reminder for the meeting every monday at two p. m.","intent":"calendar_set","want":"add","kind":"event","day":"monday"}
+{"id":"massive-9014","text":"please set a notification on twenty third october about meeting with my colleague","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7195","text":"set a reminder for tomorrow for meeting with allen","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-15512","text":"please update me on my social media accounts","intent":"social_query","want":"none","kind":"question","day":null}
+{"id":"massive-4341","text":"raise the volume of the speakers","intent":"audio_volume_up","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-756","text":"can you turn off wemo plug socket","intent":"iot_wemo_off","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-11177","text":"add a wrist watch to the shopping list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-8877","text":"set twenty first april every year as dad's birthday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-3532","text":"please change time zone to canada","intent":"datetime_convert","want":"none","kind":"question","day":null}
+{"id":"massive-7401","text":"add valentine's day with her tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-1893","text":"is that the song from specter","intent":"music_query","want":"none","kind":"question","day":null}
+{"id":"massive-9957","text":"how long should you cook a whole chicken in a three hundred and seventy five degree oven","intent":"cooking_recipe","want":"none","kind":"question","day":null}
+{"id":"massive-8177","text":"can you send meeting invitation to mr. chen on next monday six hundred p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8420","text":"is there anything i need to be aware of","intent":"calendar_query","want":"none","kind":"question","day":null}
+{"id":"massive-2037","text":"change lights to red","intent":"iot_hue_lightchange","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-191","text":"switch on the plug","intent":"iot_wemo_on","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6757","text":"put reminder to call pawel tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-8270","text":"notification of meeting on wednesday","intent":"calendar_set","want":"add","kind":"event","day":"wednesday"}
+{"id":"massive-5923","text":"i need a high volume","intent":"audio_volume_up","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8073","text":"schedule a sales meeting for wednesday at eleven am","intent":"calendar_set","want":"add","kind":"event","day":"wednesday"}
+{"id":"massive-10871","text":"add pick up kids from school to my to do list for today","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-751","text":"don't talk until i ask you to","intent":"audio_volume_mute","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8880","text":"set a reminder about tomorrow's meeting at nine am","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7627","text":"remind me to make a pizza tomorrow morning","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-11159","text":"remove yams","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6787","text":"create meeting with paul tomorrow at six p. m.","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7707","text":"remind me that i have a meeting with cassy for an ola event happening tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-5912","text":"cut the songs in this musics","intent":"music_settings","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7209","text":"can you remind me to take the garbage out on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-8474","text":"add jane's birthday party for tomorrow two p. m. at one hundred and twenty three main on my calendar","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-10228","text":"how do i prepare all my food for cooking","intent":"cooking_recipe","want":"none","kind":"question","day":null}
+{"id":"massive-11287","text":"open podcast by the young turks","intent":"play_podcasts","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-3004","text":"what year was the song created","intent":"music_query","want":"none","kind":"question","day":null}
+{"id":"massive-7856","text":"set a meeting with the h. r. department for the end of the month","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8765","text":"put my dinner at red lobster on the calendar for today at nine","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-9750","text":"using play pause button","intent":"play_audiobook","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7711","text":"hey cancel all my other meetings and calls for second march as it is jim's birthday tag it as an event in your calendar","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-4980","text":"volume settings please","intent":"audio_volume_other","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8428","text":"olly add lunch appointment with lisa to january second at twelve thirty p. m.","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-9109","text":"make a calendar note exhibition two thousand and seventeen mass on mar twenty five","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7543","text":"clear all events from my calendar for next week","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-11672","text":"movie times tonight","intent":"recommendation_movies","want":"none","kind":"question","day":null}
+{"id":"massive-1726","text":"what will be the highest temperature in coming week","intent":"weather_query","want":"none","kind":"question","day":null}
+{"id":"massive-4028","text":"color the lights red","intent":"iot_hue_lightchange","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7197","text":"remind me of my sister's birthday party tomorrow an hour before it starts","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-1174","text":"give a pleasant sound","intent":"audio_volume_other","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6168","text":"olly no notifications for five minutes","intent":"audio_volume_mute","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8211","text":"schedule and appointment with mike for next thursday morning","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-9182","text":"cancel my plans to pick up my parents from the airport","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-7578","text":"have john join me on the tenth at the fifth floor meeting","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-12077","text":"what are the concerts happening nearby","intent":"recommendation_events","want":"none","kind":"question","day":null}
+{"id":"massive-3502","text":"please turn off the lights in the bedroom","intent":"iot_hue_lightoff","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-9110","text":"exhibition two thousand and seventeen mass on mar twenty five make a note of it on the corresponding date","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-16364","text":"let me see what emails i got","intent":"email_query","want":"none","kind":"question","day":null}
+{"id":"massive-5823","text":"decrease twenty percent","intent":"audio_volume_down","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7550","text":"manage a meeting for today morning","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-3175","text":"turn off the speakers","intent":"audio_volume_mute","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10470","text":"remove a list of food items purchased last week","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-9006","text":"set a birthday event for wednesday","intent":"calendar_set","want":"add","kind":"event","day":"wednesday"}
+{"id":"massive-7491","text":"add reminder today evening to collect the parcel from jakes bristo","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-10678","text":"add spent five dollars in my expenses list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-10853","text":"take that off there","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-11783","text":"what are the events happening around me today","intent":"recommendation_events","want":"none","kind":"question","day":null}
+{"id":"massive-8473","text":"add jane's birthday party at one hundred and twenty three main for two p. m. tomorrow on my calendar","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-2105","text":"i love anything by elton john","intent":"music_likeness","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-3043","text":"reset alarm","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8841","text":"add to calendar every year on may two is mary's birthday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7626","text":"make a note to pay the electricity bill and remind me on saturday at nine am","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-8435","text":"please set work meeting at twelve p. m. for every thursday in february","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-3880","text":"what is the weather like now","intent":"weather_query","want":"none","kind":"question","day":null}
+{"id":"massive-8330","text":"can you remind me of the meeting today at four p. m.","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-11088","text":"put milk on the shopping list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-4329","text":"do you recognize the song playing on my phone","intent":"music_query","want":"none","kind":"question","day":null}
+{"id":"massive-8303","text":"set a meeting with mr. forman for thursday at two p. m.","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-9085","text":"i want a reminder for an editor's meeting at two p. m. thursday","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-7519","text":"add my meeting in google office tomorrow ten am","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-16555","text":"what street does sarah live on check my phone book","intent":"email_querycontact","want":"none","kind":"question","day":null}
+{"id":"massive-5922","text":"please raise the volume of speaker","intent":"audio_volume_up","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6988","text":"please set a reminder for the office party next saturday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-4901","text":"turn down media volume","intent":"audio_volume_down","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-12720","text":"what is my eta to the office if i leave in thirty minutes","intent":"transport_traffic","want":"none","kind":"question","day":null}
+{"id":"massive-12637","text":"what's traffic look like over the golden gate bridge","intent":"transport_traffic","want":"none","kind":"question","day":null}
+{"id":"massive-11195","text":"add coffee to the grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-7198","text":"don't let me forget rover's vet appointment on the twenty fifth","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8885","text":"remind me about tuesday meeting with client at ten am","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-9401","text":"activate radio and tune into nine hundred and eighty nine","intent":"play_radio","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-3465","text":"please turn off the alarm","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-7601","text":"set reminder for meeting tuesday with bill","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-8507","text":"how busy am i this week","intent":"calendar_query","want":"none","kind":"question","day":null}
+{"id":"massive-8955","text":"thursday at three p. m. there is a teachers meeting i need to be reminded of","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-6843","text":"add a meeting tomorrow with a pamela at six","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7191","text":"create a birthday wish reminder for tomorrow at ten am","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-11906","text":"tell me about activities in my area this weekend","intent":"recommendation_events","want":"none","kind":"question","day":null}
+{"id":"massive-8005","text":"on monday the twentieth i need to have a conversation with greg about our weekend trip","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8047","text":"on february fourteenth make dinner reservations at the restaurant","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7560","text":"make sure to remind me to pay my bills tomorrow morning","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-10910","text":"read my lists to me","intent":"lists_query","want":"none","kind":"question","day":null}
+{"id":"massive-7032","text":"set reminder for tomorrow morning about my meeting","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-9073","text":"remove that event from calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-7732","text":"set bob's birthday for every june third","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-10802","text":"get rid of the last list","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-10699","text":"inform me on the items on the list","intent":"lists_query","want":"none","kind":"question","day":null}
+{"id":"massive-4585","text":"show them where the keys to internal locks are located in case they have to exit your home quickly","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6766","text":"remind me to go to the gym every monday and tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-3223","text":"lower lights please","intent":"iot_hue_lightdim","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7055","text":"schedule a meeting with matt at eleven am on thursday","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-8666","text":"erase all events from my calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-9153","text":"please add dinner with mary to my calendar on saturday","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-171","text":"olly do they deliver home","intent":"takeaway_query","want":"none","kind":"question","day":null}
+{"id":"massive-3275","text":"does shibaru sushi deliver","intent":"takeaway_query","want":"none","kind":"question","day":null}
+{"id":"massive-10627","text":"put pencil on a new grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-14410","text":"has pound value decreased","intent":"qa_currency","want":"none","kind":"question","day":null}
+{"id":"massive-7060","text":"remind me thirty minutes early that i have a teleconference on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-8690","text":"i have dinner with my sister this saturday","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-7537","text":"please set up a meeting with becky at three p. m. on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-9081","text":"day after tomorrow will conduct all meetings","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8017","text":"add a meeting with my mother for next sunday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-13237","text":"what does diverse mean","intent":"qa_definition","want":"none","kind":"question","day":null}
+{"id":"massive-7103","text":"please invite kim marc and julian to a meeting on thursday at three p. m.","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-1127","text":"play all songs on shuffle","intent":"play_music","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-6922","text":"remind me about my meeting with joe at ten on monday","intent":"calendar_set","want":"add","kind":"event","day":"monday"}
+{"id":"massive-10808","text":"delete last item listed","intent":"lists_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-14743","text":"how much is one dollar in euros","intent":"qa_currency","want":"none","kind":"question","day":null}
+{"id":"massive-6077","text":"i want to hear the latest world news from today","intent":"news_query","want":"none","kind":"question","day":null}
+{"id":"massive-8251","text":"i need next week's lunch put on the calendar","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7179","text":"please give me a two hour warning before next saturdays meeting","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7418","text":"meeting this friday","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-8887","text":"alert me two hours before my meeting on tuesday with client happening at ten in the morning","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-16524","text":"can you tell me the phone number of me","intent":"email_querycontact","want":"none","kind":"question","day":null}
+{"id":"massive-8236","text":"i need a reminder for tomorrow for joe's party after work","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-8181","text":"can you remove seeing dentist from my calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-9063","text":"add lee's birthday to the calendar on twenty two june","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-5294","text":"can you turn it up a little","intent":"audio_volume_up","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-10933","text":"put wash the car to my to do list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-8051","text":"add to calendar doctor k. at three hundred and thirty p. m. on march seven","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8406","text":"delete all events for tomorrow","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6762","text":"drop my june holiday from calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-6744","text":"put meeting with pawel for tomorrow ten am","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-4315","text":"turn off my room lights","intent":"iot_hue_lightoff","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-1237","text":"please adjust the colors in my lights","intent":"iot_hue_lightchange","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8142","text":"please add a birthday party on saturday evening","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-12388","text":"what time will i arrive home if i take this train","intent":"transport_query","want":"none","kind":"question","day":null}
+{"id":"massive-8874","text":"make a note of my doctor's appointment on wednesday next week","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7323","text":"please enter in my calendar an appointment with doctor branden for this friday at six p. m.","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-16452","text":"do i have any missed call from patrick","intent":"email_querycontact","want":"none","kind":"question","day":null}
+{"id":"massive-5313","text":"please put radio in shuffle","intent":"music_settings","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-8927","text":"remove all the events from my whole calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-11167","text":"add milk to my shopping list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-4067","text":"do you know what day it is","intent":"datetime_query","want":"none","kind":"question","day":null}
+{"id":"massive-8818","text":"can you add my brother's birthday dinner at rusk for march twenty third","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8642","text":"add conference call at four p. m. to my reminders for today","intent":"calendar_set","want":"add","kind":"event","day":"today"}
+{"id":"massive-7517","text":"schedule a meeting on tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-12583","text":"how is the traffic now","intent":"transport_traffic","want":"none","kind":"question","day":null}
+{"id":"massive-8266","text":"make sure to remind about tomorrows afternoon meeting","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7634","text":"for the next three sundays remind me i have yoga class at noon","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-11738","text":"show timings","intent":"recommendation_movies","want":"none","kind":"question","day":null}
+{"id":"massive-5373","text":"bring up my last playlist from tidal","intent":"play_music","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7638","text":"add dentist appointment for friday at five","intent":"calendar_set","want":"add","kind":"event","day":"friday"}
+{"id":"massive-7637","text":"add birthday reminder on september four","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-7181","text":"wake me at six am thursday so i have time for the meeting","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-7192","text":"set a reminder for wishing a friend tomorrow at ten am","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-8264","text":"remind me about tomorrows meeting tonight","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-2263","text":"show me the dim color","intent":"iot_hue_lightdim","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-11578","text":"find events near by","intent":"recommendation_events","want":"none","kind":"question","day":null}
+{"id":"massive-11060","text":"add paper towels to the grocery list","intent":"lists_createoradd","want":"add","kind":"list","day":null}
+{"id":"massive-13","text":"time to sleep olly","intent":"iot_hue_lightoff","want":"none","kind":"elsewhere","day":null}
+{"id":"massive-7561","text":"remind me about the office meeting tomorrow at seven","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7409","text":"create an event gym day on monday and set it to repeat","intent":"calendar_set","want":"add","kind":"event","day":"monday"}
+{"id":"massive-560","text":"turn off eight am alarm","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-9037","text":"mark all remaining calendar events for today as cleared","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8556","text":"delete the work luncheon this friday","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-9005","text":"set an anniversary event for tuesday","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-7262","text":"create a notification reminder for meeting tomorrow","intent":"calendar_set","want":"add","kind":"event","day":"tomorrow"}
+{"id":"massive-7403","text":"add new year with family next week","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-9154","text":"i need to add baseball practice on saturday at two p. m.","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-8160","text":"i need to be reminded that there is a meeting for paul's retirement set reminder for tuesday at three p. m.","intent":"calendar_set","want":"add","kind":"event","day":"tuesday"}
+{"id":"massive-1079","text":"what will be tomorrow's weather in this location","intent":"weather_query","want":"none","kind":"question","day":null}
+{"id":"massive-6826","text":"add repeating event on saturday on seven am named cinema time","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
+{"id":"massive-6856","text":"give me a reminder notification on tomorrow's meeting at ten am","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-6953","text":"remove all from calendar","intent":"calendar_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8873","text":"remember dinner on thursday at bistro italia","intent":"calendar_set","want":"add","kind":"event","day":"thursday"}
+{"id":"massive-16337","text":"tell about my new emails","intent":"email_query","want":"none","kind":"question","day":null}
+{"id":"massive-894","text":"turn off the alarm for tomorrow morning","intent":"alarm_remove","want":"none","kind":"remove","day":null}
+{"id":"massive-8718","text":"make appointment for next friday","intent":"calendar_set","want":"add","kind":"event","day":null}
+{"id":"massive-8018","text":"add a party in ny city for this saturday","intent":"calendar_set","want":"add","kind":"event","day":"saturday"}
