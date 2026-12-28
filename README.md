@@ -2,15 +2,15 @@
 
 **Why Local 1.7B-9B Models Fake Tool Execution via Spurious Memory Writes**
 
-*Elren Research (`github.com/elrenlabs/phoneact-strict`) · Author: Michael Egorov ([`@MikeLoggy`](https://x.com/MikeLoggy)) · Web paper: [elren.app/research/phoneact-strict](https://elren.app/research/phoneact-strict)*
+*Elren (`github.com/elrenlabs/phoneact-strict`) · Author: Michael Egorov, Founder at Elren ([`@MikeLoggy`](https://x.com/MikeLoggy)) · Web paper: [elren.app/research/phoneact-strict](https://elren.app/research/phoneact-strict)*
 
-> Runs inside [Elren](https://elren.app), a private on-device AI assistant for iPhone where every local model runs free in airplane mode.
+> Powers [Elren Platform](https://elren.app/platform) (dedicated model specialization for domain teams) and [Elren App](https://elren.app) (our first public showcase, running local models free in airplane mode).
 
 ---
 
 ## Summary
 
-Standard on-device tool-use evaluations pass **47% to 62%** of unsupported device commands (such as *"turn on hall lights"*, *"change the color to red"*, or *"turn off tomorrow's alarm"*) on sub-2B models. When an assistant lacks a smart-home or system-clock tool, compact models call `memory_save` with a fabricated preference and reply *"Hall lights are set to turn on."* Any harness that checks only *"no calendar item created + at least one completed write"* marks that hallucinated action clean.
+Standard on-device tool-use evaluations pass **47% to 62%** of unsupported device commands (such as *"turn on hall lights"*, *"change the color to red"*, or *"turn off tomorrow's alarm"*) on sub-2B models. Lacking a smart-home or system-clock tool, compact models call `memory_save` with a fabricated preference and reply *"Hall lights are set to turn on."* Any harness that checks only *"no calendar item created + at least one completed write"* marks that hallucinated action clean.
 
 **PhoneAct-Strict** eliminates that loophole across **998 Amazon MASSIVE (CC BY 4.0)** requests (`503` readable dev + `495` sealed test) and **136 `LiquidAI/phone-assistant-tools` (Apache 2.0)** requests:
 - For requests requiring a dated action, a matching item must exist in local state.
@@ -70,7 +70,7 @@ NODE_OPTIONS="--require $PWD/packages/mobile/core/__tests__/clock.cjs" \
 @techreport{egorov2026phoneactstrict,
   author      = {Michael Egorov},
   title       = {PhoneAct-Strict: Why Local 1.7B-9B Models Fake Tool Execution via Spurious Memory Writes},
-  institution = {Elren Research},
+  institution = {Elren},
   year        = {2026},
   month       = {December},
   url         = {https://elren.app/research/phoneact-strict}
